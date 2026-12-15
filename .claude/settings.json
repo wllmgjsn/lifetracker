@@ -1,9 +1,0 @@
-{
-  "outputStyle": "Mentor",
-  "permissions": {
-    "ask": [
-      "Edit(**/src/**)",
-      "Write(**/src/**)"
-    ]
-  }
-}
