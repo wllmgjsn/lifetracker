@@ -1,0 +1,26 @@
+:host {
+  display: block;
+  align-self: stretch;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  box-shadow: 0 -1px 4px rgba(0, 0, 0, 0.35);
+}
+
+.footer__text {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.footer__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
