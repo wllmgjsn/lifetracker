@@ -9,3 +9,15 @@ body {
   margin: 0;
   padding: 0;
 }
+
+.box {
+  padding: 1em;
+}
+.box--contained {
+  background-color: rgba(0, 0, 0, 0.154);
+  justify-items: center;
+}
+
+.greetings-title {
+  color: white;
+}

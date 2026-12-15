@@ -1,11 +1,22 @@
 <router-outlet>
 
   <main class="main">
-    
+
     <app-header [title]="title()" />
-    <div class="content"></div>
-    <main-card></main-card>
+
+    <div class="content">
+
+      <div class="box">
+        <h1 class="greetings-title">Welcome in your life !</h1>
+
+      </div>
+
+      <app-dashboard></app-dashboard>
+
+    </div>
+
+    <app-footer [title]="title()" />
 
   </main>
 
-<router-outlet />
+  <router-outlet />
