@@ -1,0 +1,6 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-primary-dark);
+    align-items: center;
+}
