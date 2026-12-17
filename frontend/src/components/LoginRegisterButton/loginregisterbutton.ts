@@ -6,5 +6,4 @@ import { Component } from "@angular/core";
     styleUrl : 'loginregisterbutton.css'
 })
 export class LoginRegisterButton {
-    
 }

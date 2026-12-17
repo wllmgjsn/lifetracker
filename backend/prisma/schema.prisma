@@ -37,6 +37,7 @@ model User {
   birthDate DateTime? @db.Date
   sex Sex?
   heightCm Int?
+  weightKg Decimal? @db.Decimal(5,2)
   role Role
   status UserStatus
   registerDate DateTime @default(now())
